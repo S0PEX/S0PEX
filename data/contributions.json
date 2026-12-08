@@ -1827,12 +1827,17 @@
   },
   {
    "date": "2026-12-07",
-   "level": 0,
-   "count": 7
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-08",
+   "level": 2,
+   "count": 11
   }
  ],
- "total": 3830,
- "current_streak": 366,
- "longest_streak": 366,
+ "total": 3835,
+ "current_streak": 367,
+ "longest_streak": 367,
  "best_day": 31
 }
