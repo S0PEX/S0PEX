@@ -13,7 +13,7 @@
 <p align="center">Backend and infrastructure developer. I work on distributed systems, cloud infrastructure and CI/CD.</p>
 
 <p align="center">
-<a href="https://de.linkedin.com/in/artur-komaristych-89b623171"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/artur-komaristych/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/S0PEX"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
