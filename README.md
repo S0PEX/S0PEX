@@ -3,7 +3,7 @@
   <img src="./img/contrib-heatmap.svg" width="860" alt="GitHub contribution heatmap for the last year" />
   <br><br>
   <h3><code>s0pex@github ~ $ whoami</code></h3>
-  <img src="./img/whoami.svg" width="860" alt="whoami: Artur Komaristych, Senior Software Developer at Infolytics AG. M.Sc. Computer Science, University of Cologne, 2026, with honors, thesis at DLR. B.Sc. Computer Science, RWTH Aachen, 2022, thesis at Fraunhofer IPT. Focus: distributed systems, backend, DevOps. Away from the keyboard: scuba diving, climbing, badminton." />
+  <img src="./img/whoami.svg" width="860" alt="whoami: Artur Komaristych, Software Engineer at Infolytics AG. M.Sc. Computer Science, University of Cologne, 2026, with honors, thesis at DLR. B.Sc. Computer Science, RWTH Aachen, 2022, thesis at Fraunhofer IPT. Focus: distributed systems, backend, DevOps. Away from the keyboard: scuba diving, climbing, badminton." />
   <br>
   <sub>"Code is like humor. When you have to explain it, it's bad." - Cory House</sub>
 </div>
@@ -22,7 +22,7 @@
 <div align="center">
 
 <h3><code>s0pex@github ~ $ cat experience.md</code></h3>
-<img src="./img/experience.svg" width="860" alt="Experience at Infolytics AG: Senior Software Developer 2026 to present, Software Developer 2022 to 2026, Working Student 2018 to 2022." />
+<img src="./img/experience.svg" width="860" alt="Experience at Infolytics AG: Software Engineer 2026 to present, Software Engineer 2022 to 2026, Working Student 2018 to 2022." />
 
 <br><br>
 
@@ -49,15 +49,16 @@
 
 #### Experience
 
-**Senior Software Developer**, Infolytics AG (2026 to present)
+**Software Engineer**, Infolytics AG (2026 to present)
 
 - Technical owner of three business domains of a live public-sector platform (Spring Boot, Angular, OpenShift) where applications are submitted and processed by caseworkers
 - End-to-end responsibility for these domains: architecture, delivery, operations and direct customer contact
 - Still active on SDF, the Infolytics signal data platform: feature development and consulting
 - Mentor junior developers and working students
 
-**Software Developer**, Infolytics AG (2022 to 2026)
+**Software Engineer**, Infolytics AG (2022 to 2026)
 
+- Roughly 35 hours per week alongside the M.Sc.
 - Continued developing SDF alongside new responsibilities
 - Led the migration of the SDF frontend applications from jQuery to Angular, and of the backend from MaxDB to PostgreSQL including all existing data, with no downtime
 - Tracked down hard production issues (memory leaks, network protocol bugs) and shipped the fixes
@@ -67,7 +68,7 @@
 
 - Developed the Java client library for the native TCP protocol of SDF, the signal data platform behind WiValdi<b>*</b>, a DLR wind research project with 2,000+ sensors. Also worked on the C++ backend
 - Other Java projects: optimization and maintenance
-- Hired full-time right after the B.Sc.
+- Stayed on after the B.Sc.
 
 <b>*</b> WiValdi (also called DFWind) is a DLR research project. I worked on SDF, the Infolytics signal data platform it runs on, not on WiValdi itself.
 

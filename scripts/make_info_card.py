@@ -7,7 +7,7 @@ from pathlib import Path
 
 LINES = [
     ("Name", "Artur Komaristych"),
-    ("Now", "Senior Software Developer @ Infolytics AG"),
+    ("Now", "Software Engineer @ Infolytics AG"),
     ("M.Sc.", "CS @ University of Cologne, 2026, honors"),
     ("", "└ Master Thesis @ DLR"),
     ("B.Sc.", "CS @ RWTH Aachen, 2022"),

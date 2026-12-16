@@ -102,7 +102,7 @@ def chips(groups):
 EXPERIENCE = [
     (
         ["2026", "present"],
-        "Senior Software Developer",
+        "Software Engineer",
         "Infolytics AG",
         [
             "Technical owner of three business domains of a live public-sector platform (Spring Boot, Angular, OpenShift) where applications are submitted and processed by caseworkers",
@@ -113,9 +113,10 @@ EXPERIENCE = [
     ),
     (
         ["2022", "2026"],
-        "Software Developer",
+        "Software Engineer",
         "Infolytics AG",
         [
+            "Roughly 35 hours per week alongside the M.Sc.",
             "Continued developing SDF alongside new responsibilities",
             "Led the migration of the SDF frontend applications from jQuery to Angular, and of the backend from MaxDB to PostgreSQL including all existing data, with no downtime",
             "Tracked down hard production issues (memory leaks, network protocol bugs) and shipped the fixes",
@@ -129,7 +130,7 @@ EXPERIENCE = [
         [
             "Developed the Java client library for the native TCP protocol of SDF, the signal data platform behind WiValdi*, a DLR wind research project with 2,000+ sensors. Also worked on the C++ backend",
             "Other Java projects: optimization and maintenance",
-            "Hired full-time right after the B.Sc.",
+            "Stayed on after the B.Sc.",
         ],
     ),
 ]
